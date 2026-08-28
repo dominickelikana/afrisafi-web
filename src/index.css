@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Georgia", serif;
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  
+  --color-sage-50: #F5F5F0;
+  --color-sage-100: #E0E7E1;
+  --color-sage-600: #6B6B50;
+  --color-sage-700: #5A5A40;
+  --color-sage-800: #484832;
+  
+  --color-terracotta-500: #D97757;
+  --color-terracotta-600: #C06345;
+  
+  --color-cream-50: #F5F5F0;
+  --color-cream-100: #E9E9E0;
+  --color-cream-200: #E2E2D8;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F5F5F0;
+  color: #1A1A1A;
+}
+
+h1, h2, h3, .font-serif {
+  font-family: var(--font-serif);
+}

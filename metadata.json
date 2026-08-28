@@ -1,0 +1,6 @@
+{
+  "name": "AfriSafi Botanicals - Tanzanian Liquid Soap Co.",
+  "description": "Artisanal natural liquid soaps, body wash, dishwashing liquid, and bulk laundry refills in Tanzania with M-Pesa & mobile money checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
